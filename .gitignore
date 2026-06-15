@@ -1,0 +1,5 @@
+snd/*.wav
+snd/*.sfxr
+sndsrc/
+.score*
+hangman.ronn
